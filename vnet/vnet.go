@@ -2,4 +2,8 @@
 // SPDX-License-Identifier: MIT
 
 // Package vnet provides a virtual network layer for pion
+
+//go:build !tinygo
+// +build !tinygo
+
 package vnet
